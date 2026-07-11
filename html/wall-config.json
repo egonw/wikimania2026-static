@@ -1,0 +1,13 @@
+{
+    "servers": ["wikis.world","wikimedia.social","social.wikimedia.de","en.osm.town"],
+    "tags": [ "wikimania", "wikimania26", "wikimania2026" ],
+    "accounts": [ "@Wikimedia_Fr@wikis.world"
+    ],
+    "hideSensitive": true,
+    "hideBots": false,
+    "hideReplies": false,
+    "limit": 20,
+    "interval": 30,
+    "title": "Wikimania 2026 - Fediwall",
+    "theme": "light"
+}
